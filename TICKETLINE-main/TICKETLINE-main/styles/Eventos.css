@@ -1,0 +1,96 @@
+body, html 
+{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.nav {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.nav a {
+    color: #ff5733;
+    text-decoration: none;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.container 
+{
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 
+{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.evento 
+{
+    display: flex;
+    background-color: #fff;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.evento img 
+{
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.detalhes 
+{
+    flex: 1;
+}
+
+.detalhes h2 
+{
+    margin: 0 0 10px;
+}
+
+.detalhes p 
+{
+    margin: 5px 0;
+}
+
+.preco 
+{
+    font-weight: bold;
+    color: #ff5733;
+}
+
+.btn 
+{
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1em;
+    color: white;
+    background-color: #ff5733;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover 
+{
+    background-color: #e74c3c;
+}

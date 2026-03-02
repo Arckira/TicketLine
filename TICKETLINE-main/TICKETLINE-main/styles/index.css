@@ -1,0 +1,76 @@
+/* Define margin and padding for body and html */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.nav {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.nav a {
+    color: white; /* Pode ajustar a cor conforme necessário */
+    text-decoration: none;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Style the background image and container */
+.background {
+    background-image: url('../images/Index Photo.jpg'); /* Replace with your background image path */
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Create a dark overlay */
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Center content in the overlay */
+.content {
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 3em;
+}
+
+/* Style the button */
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: white;
+    background-color: #ff5733;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.btn:hover {
+    background-color: #e74c3c;
+}
+
