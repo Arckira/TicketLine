@@ -22,12 +22,7 @@ HTML5, CSS3, JavaScript, PHP (PDO) e MySQL, a correr em XAMPP.
 4. Copiar `config.example.php` para `config.php` e ajustar as credenciais, se necessário.
 5. Abrir `http://localhost/ticketline` no browser.
 
-![Captura de ecrã](docs/screenshot.png)
-
-## Autores
-
-- 1200331 – José Pinheiro
-- 1222586 – Tiago Gonçalves
+Desenvolvido por Tiago Gonçalves.
 
 ---
 
