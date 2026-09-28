@@ -90,7 +90,14 @@ h1
     transition: background-color 0.3s ease;
 }
 
-.btn:hover 
+.btn:hover
 {
     background-color: #e74c3c;
+}
+
+/* Cinzento para mostrar que a ação ainda não está disponível (o carrinho está fora do âmbito). */
+.btn:disabled
+{
+    background-color: #999;
+    cursor: not-allowed;
 }

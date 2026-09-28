@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sessão</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/scripts.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Iniciar sessão</h1>
+      <!-- Sem "required": a validação nativa do browser impediria o check_login() de mostrar a mensagem na página. -->
+      <form action="login.php" method="post" onsubmit="return check_login()">
+        <label for="username">Nome de utilizador</label>
+        <input type="text" id="username" name="username" placeholder="Nome de utilizador" autocomplete="username"><br><br>
+        <label for="password">Palavra-passe</label>
+        <input type="password" id="password" name="password" placeholder="Palavra-passe" autocomplete="current-password"><br><br>
+        <p id="login-error" role="alert"></p>
+        <input class="botao" type="submit" value="Iniciar sessão">
+      </form>
+      <p>Esta é a tua primeira visita? <a href="Registo.html">Criar conta</a>.</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+# Credenciais locais da base de dados (usar config.example.php como modelo)
+config.php
+
+# Ficheiros gerados pelo sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuração pessoal do editor
+.vscode/

@@ -1,4 +1,4 @@
-/* Define margin and padding for body and html */
+/* Sem margens para a imagem de fundo ocupar o ecrã inteiro. */
 body, html {
     margin: 0;
     padding: 0;
@@ -13,7 +13,7 @@ body, html {
 }
 
 .nav a {
-    color: white; /* Pode ajustar a cor conforme necessário */
+    color: white;
     text-decoration: none;
     margin: 0 5px;
     font-weight: bold;
@@ -23,9 +23,9 @@ body, html {
     text-decoration: underline;
 }
 
-/* Style the background image and container */
+/* Imagem de fundo a cobrir a página de entrada. */
 .background {
-    background-image: url('../images/Index Photo.jpg'); /* Replace with your background image path */
+    background-image: url('../images/index-photo.jpg');
     background-size: cover;
     background-position: center;
     height: 100%;
@@ -34,7 +34,7 @@ body, html {
     align-items: center;
 }
 
-/* Create a dark overlay */
+/* Camada escura para garantir contraste entre o texto e a imagem. */
 .overlay {
     background-color: rgba(0, 0, 0, 0.5);
     width: 100%;
@@ -44,7 +44,7 @@ body, html {
     align-items: center;
 }
 
-/* Center content in the overlay */
+/* Centra o título e o botão sobre a imagem. */
 .content {
     text-align: center;
     color: white;
@@ -55,7 +55,7 @@ h1 {
     font-size: 3em;
 }
 
-/* Style the button */
+/* Inclui text-decoration: none porque o botão é um <a>. */
 .btn {
     display: inline-block;
     padding: 15px 30px;
@@ -69,7 +69,7 @@ h1 {
     transition: background-color 0.3s ease;
 }
 
-/* Button hover effect */
+/* Feedback visual ao passar o rato. */
 .btn:hover {
     background-color: #e74c3c;
 }
