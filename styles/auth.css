@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 16px 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: linear-gradient(to right, rgb(220, 110, 20), rgb(71, 37, 17));
+}
+
+/* Seta fixa no canto, para voltar aos eventos a partir de qualquer ponto da página. */
+.voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px 8px 10px;
+  border-radius: 999px;
+  background-color: rgba(0, 0, 0, 0.35);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.voltar:hover,
+.voltar:focus-visible {
+  background-color: rgba(0, 0, 0, 0.6);
+  transform: translateX(-3px);
+}
+
+.cartao {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  min-height: 520px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #1a0f08;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* Metade visual: a mesma fotografia da página inicial, escurecida em baixo para o texto se ler. */
+.visual {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+  color: white;
+  background-image:
+    linear-gradient(to top, rgba(26, 15, 8, 0.95), rgba(26, 15, 8, 0.1) 60%),
+    url('../images/index-photo.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* O registo usa outra fotografia para as duas páginas não parecerem a mesma. */
+.visual-registo {
+  background-image:
+    linear-gradient(to top, rgba(26, 15, 8, 0.95), rgba(26, 15, 8, 0.1) 60%),
+    url('../images/rock-in-rio.jpg');
+}
+
+.visual h2 {
+  margin: 0 0 10px;
+  font-size: 1.8em;
+  line-height: 1.2;
+}
+
+.visual p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.visual .marca {
+  margin-bottom: 12px;
+  color: rgb(233, 187, 102);
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+}
+
+.formulario {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px;
+  color: white;
+}
+
+.formulario h1 {
+  margin: 0 0 6px;
+  font-size: 2em;
+}
+
+.subtitulo {
+  margin: 0 0 28px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Campos claros: o check_login() pinta-os de rosa em caso de erro e o texto escuro continua legível. */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  background-color: #fff7ee;
+  color: #1a0f08;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: rgb(233, 187, 102);
+}
+
+/* Tom claro para manter o contraste sobre o fundo escuro do formulário. */
+#login-error {
+  min-height: 1.2em;
+  margin: 0 0 12px;
+  color: #ffb3b3;
+}
+
+.botao {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(233, 187, 102);
+  color: black;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.botao:hover {
+  background-color: rgb(245, 200, 115);
+}
+
+.botao:active {
+  transform: scale(0.98);
+}
+
+.rodape {
+  margin: 22px 0 0;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.rodape a {
+  color: rgb(233, 187, 102);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.rodape a:hover {
+  text-decoration: underline;
+}
+
+/* Em ecrãs estreitos a imagem passa a faixa por cima do formulário. */
+@media (max-width: 720px) {
+  .cartao {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .visual {
+    min-height: 180px;
+    padding: 24px;
+  }
+
+  .visual h2 {
+    font-size: 1.4em;
+  }
+
+  .formulario {
+    padding: 32px 24px;
+  }
+}

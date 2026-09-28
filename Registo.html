@@ -4,20 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Criar conta</title>
-    <link rel="stylesheet" href="styles/styles.css">
+    <!-- Folha partilhada pelas páginas de login e registo. -->
+    <link rel="stylesheet" href="styles/auth.css">
   </head>
   <body>
-    <div class="container">
-      <h1>Criar conta</h1>
-      <!-- Os limites repetem os do servidor para dar feedback imediato; a validação que conta é a do registo.php. -->
-      <form action="registo.php" method="post">
-        <label for="username">Nome de utilizador</label>
-        <input type="text" id="username" name="username" placeholder="Nome de utilizador" minlength="3" maxlength="50" autocomplete="username" required><br><br>
-        <label for="password">Palavra-passe</label>
-        <input type="password" id="password" name="password" placeholder="Palavra-passe" minlength="8" autocomplete="new-password" required><br><br>
-        <input class="botao" type="submit" value="Registar">
-      </form>
-      <p>Já tens conta? <a href="Login.html">Iniciar sessão</a>.</p>
-    </div>
+    <a class="voltar" href="eventos.php" aria-label="Voltar aos eventos">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Eventos</span>
+    </a>
+
+    <main class="cartao">
+      <section class="visual visual-registo">
+        <div class="visual-texto">
+          <p class="marca">TICKETLINE</p>
+          <h2>Junta-te e não percas nenhum evento.</h2>
+          <p>Cria a tua conta em segundos e garante já o teu lugar.</p>
+        </div>
+      </section>
+
+      <section class="formulario">
+        <h1>Criar conta</h1>
+        <p class="subtitulo">Só precisas de um nome e de uma palavra-passe.</p>
+
+        <!-- Os limites repetem os do servidor para dar feedback imediato; a validação que conta é a do registo.php. -->
+        <form action="registo.php" method="post">
+          <label for="username">Nome de utilizador</label>
+          <input type="text" id="username" name="username" placeholder="Nome de utilizador" minlength="3" maxlength="50" autocomplete="username" required>
+
+          <label for="password">Palavra-passe</label>
+          <input type="password" id="password" name="password" placeholder="Mínimo de 8 caracteres" minlength="8" autocomplete="new-password" required>
+
+          <input class="botao" type="submit" value="Registar">
+        </form>
+
+        <p class="rodape">Já tens conta? <a href="Login.html">Iniciar sessão</a>.</p>
+      </section>
+    </main>
   </body>
 </html>

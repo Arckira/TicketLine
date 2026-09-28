@@ -4,22 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar sessão</title>
-    <link rel="stylesheet" href="styles/styles.css">
+    <!-- Folha partilhada pelas páginas de login e registo. -->
+    <link rel="stylesheet" href="styles/auth.css">
     <script src="scripts/scripts.js"></script>
   </head>
   <body>
-    <div class="container">
-      <h1>Iniciar sessão</h1>
-      <!-- Sem "required": a validação nativa do browser impediria o check_login() de mostrar a mensagem na página. -->
-      <form action="login.php" method="post" onsubmit="return check_login()">
-        <label for="username">Nome de utilizador</label>
-        <input type="text" id="username" name="username" placeholder="Nome de utilizador" autocomplete="username"><br><br>
-        <label for="password">Palavra-passe</label>
-        <input type="password" id="password" name="password" placeholder="Palavra-passe" autocomplete="current-password"><br><br>
-        <p id="login-error" role="alert"></p>
-        <input class="botao" type="submit" value="Iniciar sessão">
-      </form>
-      <p>Esta é a tua primeira visita? <a href="Registo.html">Criar conta</a>.</p>
-    </div>
+    <a class="voltar" href="eventos.php" aria-label="Voltar aos eventos">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Eventos</span>
+    </a>
+
+    <main class="cartao">
+      <section class="visual">
+        <div class="visual-texto">
+          <p class="marca">TICKETLINE</p>
+          <h2>Os melhores eventos, a um clique.</h2>
+          <p>Concertos, festivais e desporto, com bilhetes sempre à mão.</p>
+        </div>
+      </section>
+
+      <section class="formulario">
+        <h1>Iniciar sessão</h1>
+        <p class="subtitulo">Bem-vindo de volta! Entra para continuar.</p>
+
+        <!-- Sem "required": a validação nativa do browser impediria o check_login() de mostrar a mensagem na página. -->
+        <form action="login.php" method="post" onsubmit="return check_login()">
+          <label for="username">Nome de utilizador</label>
+          <input type="text" id="username" name="username" placeholder="Nome de utilizador" autocomplete="username">
+
+          <label for="password">Palavra-passe</label>
+          <input type="password" id="password" name="password" placeholder="Palavra-passe" autocomplete="current-password">
+
+          <p id="login-error" role="alert"></p>
+          <input class="botao" type="submit" value="Iniciar sessão">
+        </form>
+
+        <p class="rodape">Esta é a tua primeira visita? <a href="Registo.html">Criar conta</a>.</p>
+      </section>
+    </main>
   </body>
 </html>
